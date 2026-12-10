@@ -1,0 +1,8 @@
+streamlit==1.68.0
+pypdf==6.17.0
+pillow>=11,<14
+qrcode==8.2
+reportlab>=4.4,<6
+pypdfium2>=4.30,<6
+pandas>=2.2,<4
+altair>=5.5,<7

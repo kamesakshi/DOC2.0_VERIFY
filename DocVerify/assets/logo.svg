@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="190" height="40" viewBox="0 0 190 40">
+  <path d="M18 3 L32 8 V19 C32 28 26 34 18 37 C10 34 4 28 4 19 V8 Z" fill="#6ea8ff"/>
+  <path d="M11 20 L16 25 L25 14" fill="none" stroke="#0b1f3a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="42" y="27" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#ffffff">DocVerify</text>
+</svg>
