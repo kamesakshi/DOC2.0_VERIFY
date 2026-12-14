@@ -166,6 +166,25 @@ Individual contributions and responsibilities should be acknowledged appropriate
 - Audit logs for document verification activities.
 - Improved verification dashboard.
 - Additional document security mechanisms.
+  ## 🧪 Sample Data & Testing
+
+DocVerify can be demonstrated using fictional sample documents to showcase its document integrity verification workflow.
+
+| Sample Document | Test Scenario | Expected Result |
+|---|---|---|
+| Sample_Certificate.pdf | Original document verification | Verified |
+| Internship_Letter.pdf | Original document verification | Verified |
+| Academic_Record.pdf | Modified document verification | Integrity Mismatch |
+| Training_Certificate.pdf | Original document verification | Verified |
+
+### Test Scenarios
+
+1. **Valid Document:** Upload a registered document and verify its integrity.
+2. **Modified Document:** Change the contents of a registered document and check whether its SHA-256 hash differs.
+3. **QR Code Verification:** Generate and use a QR code to access the document verification workflow.
+4. **Invalid Document:** Attempt to verify an unregistered document.
+
+*Note: These are illustrative test scenarios. Actual results should be confirmed through the running application.*
 
 ##  Learning Outcomes
 
