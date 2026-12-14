@@ -166,7 +166,7 @@ Individual contributions and responsibilities should be acknowledged appropriate
 - Audit logs for document verification activities.
 - Improved verification dashboard.
 - Additional document security mechanisms.
-  ## 🧪 Sample Data & Testing
+  ##  Sample Data & Testing
 
 DocVerify can be demonstrated using fictional sample documents to showcase its document integrity verification workflow.
 
