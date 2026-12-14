@@ -1,4 +1,4 @@
-# 🔐 DocVerify – QR-Based Document Authenticity & Integrity Verification System
+#  DocVerify – QR-Based Document Authenticity & Integrity Verification System
 
 <p align="center">
   <strong>Verify Documents. Protect Authenticity. Ensure Integrity.</strong>
@@ -10,7 +10,7 @@
 
 ---
 
-## 📌 About the Project
+##  About the Project
 
 **DocVerify** is a QR-based document authenticity and integrity verification system designed to improve trust in digital documents.
 
@@ -20,7 +20,7 @@ When a document is uploaded for verification, its hash can be compared with the 
 
 This project demonstrates the practical application of cryptography, document security, QR code technology, and database management.
 
-## 🎯 Objectives
+##  Objectives
 
 - Develop a secure document authenticity verification system.
 - Generate unique SHA-256 hashes for uploaded documents.
@@ -29,7 +29,7 @@ This project demonstrates the practical application of cryptography, document se
 - Maintain document-related verification records.
 - Provide a simple interface for document management and verification.
 
-## ✨ Key Features
+##  Key Features
 
 - **SHA-256 Hashing:** Generates cryptographic document fingerprints.
 - **QR Code Generation:** Creates QR codes for document verification.
@@ -39,7 +39,7 @@ This project demonstrates the practical application of cryptography, document se
 - **Document Management:** Supports document-related operations through the application.
 - **Security Mechanisms:** Incorporates security-focused functionality for document handling.
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 | Technology | Purpose |
 |---|---|
@@ -50,7 +50,7 @@ This project demonstrates the practical application of cryptography, document se
 | Database | Document and verification record management |
 | Git & GitHub | Version control and project hosting |
 
-## ⚙️ How It Works
+##  How It Works
 
 1. **Document Upload:** The user uploads a document to the system.
 2. **Hash Generation:** The application generates a unique SHA-256 hash.
@@ -60,7 +60,7 @@ This project demonstrates the practical application of cryptography, document se
 6. **Integrity Comparison:** The newly generated hash is compared against the stored hash.
 7. **Verification Result:** The system indicates whether the document matches the previously stored integrity record.
 
-## 🏗️ Project Structure
+##  Project Structure
 
 ```text
 DocVerify/
@@ -90,7 +90,7 @@ DocVerify/
 └── run_windows.bat
 ```
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### 1. Clone the Repository
 
@@ -133,7 +133,7 @@ python app.py
 
 Follow the application's startup instructions to access the interface.
 
-## 🔒 Security Considerations
+##  Security Considerations
 
 - SHA-256 is used for document integrity checking.
 - Sensitive configuration values should not be committed to GitHub.
@@ -141,7 +141,7 @@ Follow the application's startup instructions to access the interface.
 - Verification should rely on trusted stored hash records.
 - QR codes support verification workflows but do not independently guarantee document authenticity.
 
-## 🎓 Project Information
+##  Project Information
 
 | Detail | Information |
 |---|---|
@@ -152,13 +152,13 @@ Follow the application's startup instructions to access the interface.
 | Primary Algorithm | SHA-256 |
 | Repository Owner | [@kamesakshi](https://github.com/kamesakshi) |
 
-## 👥 Contributors
+##  Contributors
 
 This project was developed as a collaborative academic group project.
 
 Individual contributions and responsibilities should be acknowledged appropriately.
 
-## 🔮 Future Enhancements
+##  Future Enhancements
 
 - Integration with cloud-based document storage.
 - Digital signature verification.
@@ -167,7 +167,7 @@ Individual contributions and responsibilities should be acknowledged appropriate
 - Improved verification dashboard.
 - Additional document security mechanisms.
 
-## 📚 Learning Outcomes
+##  Learning Outcomes
 
 Through this project, we explored:
 
@@ -178,7 +178,7 @@ Through this project, we explored:
 - Secure application development.
 - Collaborative software development using Git and GitHub.
 
-## 📄 License
+##  License
 
 This project is intended for academic and educational purposes. Please contact the project contributors before reusing or redistributing the project.
 
